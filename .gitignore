@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+www/
+dist/
+
+# Capacitor native projects (generated)
+android/
+ios/
+
+# Angular cache
+.angular/
+
+# Environment (override locally)
+src/environments/environment.local.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+npm-debug.log*
